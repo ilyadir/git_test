@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "ex-1",
+    "title": "Приседания",
+    "slug": "squats",
+    "image": "https://placehold.co/600x400?text=%D0%9F%D1%80%D0%B8%D1%81%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F",
+    "description": "Приседания помогает развить ноги и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "ягодицы"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 15,
+      "restSeconds": 45
+    }
+  },
+  {
+    "id": "ex-2",
+    "title": "Выпады назад",
+    "slug": "reverse-lunges",
+    "image": "https://placehold.co/600x400?text=%D0%92%D1%8B%D0%BF%D0%B0%D0%B4%D1%8B%20%D0%BD%D0%B0%D0%B7%D0%B0%D0%B4",
+    "description": "Выпады назад помогает развить ноги и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "ягодицы"
+    ],
+    "goals": [
+      "weight_loss",
+      "tone"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 12,
+      "restSeconds": 40
+    }
+  },
+  {
+    "id": "ex-3",
+    "title": "Планка",
+    "slug": "plank",
+    "image": "https://placehold.co/600x400?text=%D0%9F%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0",
+    "description": "Планка помогает развить кор и улучшить форму.",
+    "category": "core",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "спина"
+    ],
+    "bodyFocus": [
+      "кор",
+      "спина"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 5,
+    "typeTags": [
+      "core"
+    ],
+    "prescription": {
+      "durationType": "seconds",
+      "sets": 3,
+      "seconds": 30,
+      "restSeconds": 30
+    }
+  },
+  {
+    "id": "ex-4",
+    "title": "Ягодичный мост",
+    "slug": "glute-bridge",
+    "image": "https://placehold.co/600x400?text=%D0%AF%D0%B3%D0%BE%D0%B4%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%BE%D1%81%D1%82",
+    "description": "Ягодичный мост помогает развить ягодицы и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "ягодицы"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "ягодицы",
+      "кор"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 7,
+    "typeTags": [
+      "isolation"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 15,
+      "restSeconds": 35
+    }
+  },
+  {
+    "id": "ex-5",
+    "title": "Отжимания",
+    "slug": "push-ups",
+    "image": "https://placehold.co/600x400?text=%D0%9E%D1%82%D0%B6%D0%B8%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F",
+    "description": "Отжимания помогает развить верх и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "верх"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "верх",
+      "кор"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "intermediate",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 10,
+      "restSeconds": 45
+    }
+  },
+  {
+    "id": "ex-6",
+    "title": "Отжимания от опоры",
+    "slug": "incline-push-ups",
+    "image": "https://placehold.co/600x400?text=%D0%9E%D1%82%D0%B6%D0%B8%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BE%D1%82%20%D0%BE%D0%BF%D0%BE%D1%80%D1%8B",
+    "description": "Отжимания от опоры помогает развить верх и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "верх"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "верх",
+      "кор"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "home",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 7,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 12,
+      "restSeconds": 40
+    }
+  },
+  {
+    "id": "ex-7",
+    "title": "Bird-Dog",
+    "slug": "bird-dog",
+    "image": "https://placehold.co/600x400?text=Bird-Dog",
+    "description": "Bird-Dog помогает развить кор и улучшить форму.",
+    "category": "core",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "спина"
+    ],
+    "bodyFocus": [
+      "кор",
+      "спина"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 5,
+    "typeTags": [
+      "core"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 10,
+      "restSeconds": 20
+    }
+  },
+  {
+    "id": "ex-8",
+    "title": "Dead Bug",
+    "slug": "dead-bug",
+    "image": "https://placehold.co/600x400?text=Dead%20Bug",
+    "description": "Dead Bug помогает развить кор и улучшить форму.",
+    "category": "core",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "спина"
+    ],
+    "bodyFocus": [
+      "кор",
+      "спина"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 6,
+    "typeTags": [
+      "core"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 10,
+      "restSeconds": 20
+    }
+  },
+  {
+    "id": "ex-9",
+    "title": "Супермен",
+    "slug": "superman",
+    "image": "https://placehold.co/600x400?text=%D0%A1%D1%83%D0%BF%D0%B5%D1%80%D0%BC%D0%B5%D0%BD",
+    "description": "Супермен помогает развить спина и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "спина",
+      "кор"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 6,
+    "typeTags": [
+      "isolation"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 12,
+      "restSeconds": 25
+    }
+  },
+  {
+    "id": "ex-10",
+    "title": "Шаги на месте",
+    "slug": "marching",
+    "image": "https://placehold.co/600x400?text=%D0%A8%D0%B0%D0%B3%D0%B8%20%D0%BD%D0%B0%20%D0%BC%D0%B5%D1%81%D1%82%D0%B5",
+    "description": "Шаги на месте помогает развить всё тело и улучшить форму.",
+    "category": "warmup",
+    "primaryMuscles": [
+      "всё тело"
+    ],
+    "secondaryMuscles": [
+      "ноги"
+    ],
+    "bodyFocus": [
+      "всё тело",
+      "ноги"
+    ],
+    "goals": [
+      "weight_loss",
+      "tone"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 4,
+    "typeTags": [
+      "warmup"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 4
+    }
+  },
+  {
+    "id": "ex-11",
+    "title": "Jumping Jacks",
+    "slug": "jumping-jacks",
+    "image": "https://placehold.co/600x400?text=Jumping%20Jacks",
+    "description": "Jumping Jacks помогает развить всё тело и улучшить форму.",
+    "category": "warmup",
+    "primaryMuscles": [
+      "всё тело"
+    ],
+    "secondaryMuscles": [
+      "ноги"
+    ],
+    "bodyFocus": [
+      "всё тело",
+      "ноги"
+    ],
+    "goals": [
+      "weight_loss",
+      "tone"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 5,
+    "typeTags": [
+      "warmup"
+    ],
+    "prescription": {
+      "durationType": "seconds",
+      "sets": 3,
+      "seconds": 45,
+      "restSeconds": 20
+    }
+  },
+  {
+    "id": "ex-12",
+    "title": "Растяжка бёдер",
+    "slug": "hip-stretch",
+    "image": "https://placehold.co/600x400?text=%D0%A0%D0%B0%D1%81%D1%82%D1%8F%D0%B6%D0%BA%D0%B0%20%D0%B1%D1%91%D0%B4%D0%B5%D1%80",
+    "description": "Растяжка бёдер помогает развить ноги и улучшить форму.",
+    "category": "cooldown",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "ягодицы"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 4,
+    "typeTags": [
+      "cooldown"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 4
+    }
+  },
+  {
+    "id": "ex-13",
+    "title": "Растяжка спины",
+    "slug": "back-stretch",
+    "image": "https://placehold.co/600x400?text=%D0%A0%D0%B0%D1%81%D1%82%D1%8F%D0%B6%D0%BA%D0%B0%20%D1%81%D0%BF%D0%B8%D0%BD%D1%8B",
+    "description": "Растяжка спины помогает развить спина и улучшить форму.",
+    "category": "cooldown",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "спина",
+      "кор"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 4,
+    "typeTags": [
+      "cooldown"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 4
+    }
+  },
+  {
+    "id": "ex-14",
+    "title": "Румынская тяга",
+    "slug": "rdl",
+    "image": "https://placehold.co/600x400?text=%D0%A0%D1%83%D0%BC%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%82%D1%8F%D0%B3%D0%B0",
+    "description": "Румынская тяга помогает развить спина и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "спина",
+      "ягодицы"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "intermediate",
+    "equipment": "gym",
+    "locationTags": [
+      "gym"
+    ],
+    "durationMin": 9,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 4,
+      "reps": 10,
+      "restSeconds": 60
+    }
+  },
+  {
+    "id": "ex-15",
+    "title": "Тяга гантелей в наклоне",
+    "slug": "db-row",
+    "image": "https://placehold.co/600x400?text=%D0%A2%D1%8F%D0%B3%D0%B0%20%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B9%20%D0%B2%20%D0%BD%D0%B0%D0%BA%D0%BB%D0%BE%D0%BD%D0%B5",
+    "description": "Тяга гантелей в наклоне помогает развить спина и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "верх"
+    ],
+    "bodyFocus": [
+      "спина",
+      "верх"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "intermediate",
+    "equipment": "home",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 12,
+      "restSeconds": 50
+    }
+  },
+  {
+    "id": "ex-16",
+    "title": "Жим гантелей",
+    "slug": "db-press",
+    "image": "https://placehold.co/600x400?text=%D0%96%D0%B8%D0%BC%20%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B9",
+    "description": "Жим гантелей помогает развить верх и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "верх"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "верх",
+      "кор"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "intermediate",
+    "equipment": "home",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 10,
+      "restSeconds": 55
+    }
+  },
+  {
+    "id": "ex-17",
+    "title": "Скручивания",
+    "slug": "crunches",
+    "image": "https://placehold.co/600x400?text=%D0%A1%D0%BA%D1%80%D1%83%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+    "description": "Скручивания помогает развить кор и улучшить форму.",
+    "category": "core",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "верх"
+    ],
+    "bodyFocus": [
+      "кор",
+      "верх"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 6,
+    "typeTags": [
+      "core"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 20,
+      "restSeconds": 25
+    }
+  },
+  {
+    "id": "ex-18",
+    "title": "Боковая планка",
+    "slug": "side-plank",
+    "image": "https://placehold.co/600x400?text=%D0%91%D0%BE%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%BB%D0%B0%D0%BD%D0%BA%D0%B0",
+    "description": "Боковая планка помогает развить кор и улучшить форму.",
+    "category": "core",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "спина"
+    ],
+    "bodyFocus": [
+      "кор",
+      "спина"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "intermediate",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 6,
+    "typeTags": [
+      "core"
+    ],
+    "prescription": {
+      "durationType": "seconds",
+      "sets": 3,
+      "seconds": 25,
+      "restSeconds": 25
+    }
+  },
+  {
+    "id": "ex-19",
+    "title": "Приседания с гантелью",
+    "slug": "goblet-squat",
+    "image": "https://placehold.co/600x400?text=%D0%9F%D1%80%D0%B8%D1%81%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%20%D1%81%20%D0%B3%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D1%8C%D1%8E",
+    "description": "Приседания с гантелью помогает развить ноги и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "ягодицы"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "intermediate",
+    "equipment": "home",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 9,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 4,
+      "reps": 10,
+      "restSeconds": 60
+    }
+  },
+  {
+    "id": "ex-20",
+    "title": "Зашагивания",
+    "slug": "step-ups",
+    "image": "https://placehold.co/600x400?text=%D0%97%D0%B0%D1%88%D0%B0%D0%B3%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F",
+    "description": "Зашагивания помогает развить ноги и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "ягодицы"
+    ],
+    "goals": [
+      "weight_loss",
+      "tone"
+    ],
+    "level": "novice",
+    "equipment": "home",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 3,
+      "reps": 12,
+      "restSeconds": 45
+    }
+  },
+  {
+    "id": "ex-21",
+    "title": "Mountain Climber",
+    "slug": "mountain-climber",
+    "image": "https://placehold.co/600x400?text=Mountain%20Climber",
+    "description": "Mountain Climber помогает развить кор и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "ноги"
+    ],
+    "bodyFocus": [
+      "кор",
+      "ноги"
+    ],
+    "goals": [
+      "weight_loss",
+      "tone"
+    ],
+    "level": "intermediate",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 7,
+    "typeTags": [
+      "cardio"
+    ],
+    "prescription": {
+      "durationType": "seconds",
+      "sets": 4,
+      "seconds": 30,
+      "restSeconds": 20
+    }
+  },
+  {
+    "id": "ex-22",
+    "title": "Стульчик у стены",
+    "slug": "wall-sit",
+    "image": "https://placehold.co/600x400?text=%D0%A1%D1%82%D1%83%D0%BB%D1%8C%D1%87%D0%B8%D0%BA%20%D1%83%20%D1%81%D1%82%D0%B5%D0%BD%D1%8B",
+    "description": "Стульчик у стены помогает развить ноги и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "ягодицы"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "ягодицы"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 6,
+    "typeTags": [
+      "isolation"
+    ],
+    "prescription": {
+      "durationType": "seconds",
+      "sets": 3,
+      "seconds": 40,
+      "restSeconds": 30
+    }
+  },
+  {
+    "id": "ex-23",
+    "title": "Круги руками",
+    "slug": "arm-circles",
+    "image": "https://placehold.co/600x400?text=%D0%9A%D1%80%D1%83%D0%B3%D0%B8%20%D1%80%D1%83%D0%BA%D0%B0%D0%BC%D0%B8",
+    "description": "Круги руками помогает развить верх и улучшить форму.",
+    "category": "warmup",
+    "primaryMuscles": [
+      "верх"
+    ],
+    "secondaryMuscles": [
+      "спина"
+    ],
+    "bodyFocus": [
+      "верх",
+      "спина"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 3,
+    "typeTags": [
+      "warmup"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 3
+    }
+  },
+  {
+    "id": "ex-24",
+    "title": "Кошка-корова",
+    "slug": "cat-cow",
+    "image": "https://placehold.co/600x400?text=%D0%9A%D0%BE%D1%88%D0%BA%D0%B0-%D0%BA%D0%BE%D1%80%D0%BE%D0%B2%D0%B0",
+    "description": "Кошка-корова помогает развить спина и улучшить форму.",
+    "category": "warmup",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "спина",
+      "кор"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 4,
+    "typeTags": [
+      "warmup"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 4
+    }
+  },
+  {
+    "id": "ex-25",
+    "title": "Растяжка задней поверхности бедра",
+    "slug": "hamstring-stretch",
+    "image": "https://placehold.co/600x400?text=%D0%A0%D0%B0%D1%81%D1%82%D1%8F%D0%B6%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%B4%D0%BD%D0%B5%D0%B9%20%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B1%D0%B5%D0%B4%D1%80%D0%B0",
+    "description": "Растяжка задней поверхности бедра помогает развить ноги и улучшить форму.",
+    "category": "cooldown",
+    "primaryMuscles": [
+      "ноги"
+    ],
+    "secondaryMuscles": [
+      "спина"
+    ],
+    "bodyFocus": [
+      "ноги",
+      "спина"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 4,
+    "typeTags": [
+      "cooldown"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 4
+    }
+  },
+  {
+    "id": "ex-26",
+    "title": "Поза ребёнка",
+    "slug": "child-pose",
+    "image": "https://placehold.co/600x400?text=%D0%9F%D0%BE%D0%B7%D0%B0%20%D1%80%D0%B5%D0%B1%D1%91%D0%BD%D0%BA%D0%B0",
+    "description": "Поза ребёнка помогает развить спина и улучшить форму.",
+    "category": "cooldown",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "спина",
+      "кор"
+    ],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "level": "novice",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 3,
+    "typeTags": [
+      "cooldown"
+    ],
+    "prescription": {
+      "durationType": "minutes",
+      "minutes": 3
+    }
+  },
+  {
+    "id": "ex-27",
+    "title": "Тяга верхнего блока",
+    "slug": "lat-pulldown",
+    "image": "https://placehold.co/600x400?text=%D0%A2%D1%8F%D0%B3%D0%B0%20%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B0",
+    "description": "Тяга верхнего блока помогает развить спина и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "спина"
+    ],
+    "secondaryMuscles": [
+      "верх"
+    ],
+    "bodyFocus": [
+      "спина",
+      "верх"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "advanced",
+    "equipment": "gym",
+    "locationTags": [
+      "gym"
+    ],
+    "durationMin": 9,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 4,
+      "reps": 10,
+      "restSeconds": 60
+    }
+  },
+  {
+    "id": "ex-28",
+    "title": "Жим лёжа",
+    "slug": "bench-press",
+    "image": "https://placehold.co/600x400?text=%D0%96%D0%B8%D0%BC%20%D0%BB%D1%91%D0%B6%D0%B0",
+    "description": "Жим лёжа помогает развить верх и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "верх"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "верх",
+      "кор"
+    ],
+    "goals": [
+      "strength",
+      "strength"
+    ],
+    "level": "advanced",
+    "equipment": "gym",
+    "locationTags": [
+      "gym"
+    ],
+    "durationMin": 10,
+    "typeTags": [
+      "base"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 4,
+      "reps": 8,
+      "restSeconds": 70
+    }
+  },
+  {
+    "id": "ex-29",
+    "title": "Берпи",
+    "slug": "burpee",
+    "image": "https://placehold.co/600x400?text=%D0%91%D0%B5%D1%80%D0%BF%D0%B8",
+    "description": "Берпи помогает развить всё тело и улучшить форму.",
+    "category": "main",
+    "primaryMuscles": [
+      "всё тело"
+    ],
+    "secondaryMuscles": [
+      "кор"
+    ],
+    "bodyFocus": [
+      "всё тело",
+      "кор"
+    ],
+    "goals": [
+      "weight_loss",
+      "tone"
+    ],
+    "level": "advanced",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 8,
+    "typeTags": [
+      "cardio"
+    ],
+    "prescription": {
+      "durationType": "reps",
+      "sets": 4,
+      "reps": 12,
+      "restSeconds": 40
+    }
+  },
+  {
+    "id": "ex-30",
+    "title": "Hollow Hold",
+    "slug": "hollow-hold",
+    "image": "https://placehold.co/600x400?text=Hollow%20Hold",
+    "description": "Hollow Hold помогает развить кор и улучшить форму.",
+    "category": "core",
+    "primaryMuscles": [
+      "кор"
+    ],
+    "secondaryMuscles": [
+      "верх"
+    ],
+    "bodyFocus": [
+      "кор",
+      "верх"
+    ],
+    "goals": [
+      "tone",
+      "strength"
+    ],
+    "level": "advanced",
+    "equipment": "none",
+    "locationTags": [
+      "home",
+      "anywhere"
+    ],
+    "durationMin": 6,
+    "typeTags": [
+      "core"
+    ],
+    "prescription": {
+      "durationType": "seconds",
+      "sets": 4,
+      "seconds": 25,
+      "restSeconds": 20
+    }
+  }
+]
